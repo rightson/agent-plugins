@@ -1,0 +1,12 @@
+{
+  "name": "dev-prod-tooling",
+  "description": "Design and review a project's bring-up (dev runner) and operations (deploy) tooling — split along the dev/deploy seam, pick the tool that fits each problem's shape, and make both speak one value system.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rightson Chen",
+    "email": "rightson@gmail.com"
+  },
+  "homepage": "https://github.com/rightson/agent-plugins",
+  "repository": "https://github.com/rightson/agent-plugins",
+  "license": "MIT"
+}

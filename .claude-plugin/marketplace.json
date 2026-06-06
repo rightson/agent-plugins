@@ -1,0 +1,15 @@
+{
+  "name": "rightson-agent-plugins",
+  "description": "Rightson's Claude Code plugins — distilled engineering wisdom as installable skills.",
+  "owner": {
+    "name": "Rightson Chen",
+    "email": "rightson@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "dev-prod-tooling",
+      "source": "./plugins/dev-prod-tooling",
+      "description": "Design and review a project's bring-up (dev runner) and operations (deploy) tooling — split along the dev/deploy seam, pick the tool that fits each problem's shape, and make both speak one value system."
+    }
+  ]
+}
